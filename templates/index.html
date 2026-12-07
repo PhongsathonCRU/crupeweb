@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Set Reminder</title>
+</head>
+<body>
+    <h1>Set Your Exercise Reminder</h1>
+    <form action="{{ url_for('add_reminder') }}" method="post">
+        <div>
+            <label for="time">Time:</label>
+            <input type="time" id="time" name="time" required>
+        </div>
+        <div>
+            <label for="exercise">Exercise:</label>
+            <input type="text" id="exercise" name="exercise" required>
+        </div>
+        <button type="submit">Add Reminder</button>
+    </form>
+    <p><a href="{{ url_for('show_reminders') }}">View Reminders</a></p>
+</body>
+</html>
